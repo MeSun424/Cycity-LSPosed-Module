@@ -2,7 +2,7 @@
 
 **Languages:** English | [简体中文](README.zh-CN.md)
 
-An LSPosed module scoped to `Cycity.apk 5.5.3`. The hooks are written for one target package and one tested client version.
+An LSPosed module scoped to `CycCity Anime · Cycity.apk 5.5.3`. The hooks are written for one target package and one tested client version.
 
 ## Features
 

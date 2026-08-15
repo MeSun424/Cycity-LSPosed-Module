@@ -2,7 +2,7 @@
 
 **语言：** [English](README.md) | 简体中文
 
-这是一个面向 `Cycity.apk 5.5.3` 的 LSPosed 模块。Hook 仅对应一个目标包名和一个已测试的客户端版本。
+这是一个面向 `次元城动漫·Cycity.apk 5.5.3` 的 LSPosed 模块。Hook 仅对应一个目标包名和一个已测试的客户端版本。
 
 ## 功能
 
